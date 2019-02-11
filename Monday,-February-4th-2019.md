@@ -4,7 +4,7 @@
 * Álvaro Sánchez García
 * Ángel García Menéndez
 * Luis Pastrana García
-* José Enrique Rodríguez Martín
+* Enrique José Rodríguez Martín
 * Jose Manuel Estrada-Nora Muñoz
 # Talking points
 We discussed about the programming language we would use to develop the project. We also had a bit of a brainstorm of ideas, one of those was to use the Telegram API and interface it with solid. 
