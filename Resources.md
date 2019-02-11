@@ -13,6 +13,8 @@ Here we will keep an updated list of all the useful resources we find.
     * [TypeScript  tutorial](https://www.youtube.com/watch?v=WBPrJSw7yQA)
     * [Angular 7 tutorial](https://www.youtube.com/watch?v=2a6OfacW_-I&list=PLC3y8-rFHvwhBRAgFinJR8KHIrCdTkZcZ&index=5)
     * [First Angular app (use of the generator)](https://angular.io/guide/quickstart)
+* Useful VS Code Extensions:
+    * [Write AsciiDoc with preview](https://marketplace.visualstudio.com/items?itemName=joaompinto.asciidoctor-vscode)
 
 
     
