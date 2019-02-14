@@ -15,6 +15,7 @@ Here we will keep an updated list of all the useful resources we find.
     * [First Angular app (use of the generator)](https://angular.io/guide/quickstart)
 * Useful VS Code Extensions:
     * [Write AsciiDoc with preview](https://marketplace.visualstudio.com/items?itemName=joaompinto.asciidoctor-vscode)
-
+* Chat Template:
+    * [Chat](https://www.w3schools.com/howto/howto_css_chat.asp)
 
     
