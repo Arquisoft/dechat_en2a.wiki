@@ -17,5 +17,6 @@ We will complete the documentation for next week's class:
 * Crosscutting Concepts: Ángel
 * Architecture Decisions (complete): Jose 
 * Quality Requirements: Thomas
-* Risks and Technical Debt: Enrique José
-Some people will implement a way of writing ttl files correctly structured. We will also get the inbox checking functionality in order and tweak the 
+* Risks and Technical Debt: Enrique José <br>
+
+Some people will implement a way of writing ttl files correctly structured. We will also get the inbox checking functionality in order.
