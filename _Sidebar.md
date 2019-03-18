@@ -5,4 +5,5 @@
     * [February 25th 2019](https://github.com/Arquisoft/dechat_en2a/wiki/Monday,-February-25th-2019)
     * [March 4th 2019](https://github.com/Arquisoft/dechat_en2a/wiki/Monday,-March-4th-2019)
     * [March 11th 2019](https://github.com/Arquisoft/dechat_en2a/wiki/Monday,-March-11th-2019)
+    * [March 18th 2019](https://github.com/Arquisoft/dechat_en2a/wiki/Monday,-March-18th-2019)
 * [Resources](https://github.com/Arquisoft/dechat_en2a/wiki/Resources)
