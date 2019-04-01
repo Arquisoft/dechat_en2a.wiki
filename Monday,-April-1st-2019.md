@@ -48,7 +48,7 @@ Each one of us has to fix/upgrade/extend his part of the documentation somehow:
 
 * Runtime View (Yeray): A few changes should be made to the diagram showing the final implementation, this was talked in person today so I'm not going to go into more detail.
 
-* Deployment view (Luis): Even if for now we don't have the deployment system ready we should at least write a bit about Docker and its images while we work towards the third review.
+* Deployment View (Luis): Even if for now we don't have the deployment system ready we should at least write a bit about Docker and its images while we work towards the third review.
 
 * Crosscutting Concepts (Ángel): Some formatting errors found on the page with "===", probably an easy fix. Also there is indeed session handling (in the form of the login information stored in local storage), persistence is primary (probably the most important part of the project) and now that the testing frameworks are configured you can add that information to the "Testing" section as well as finishing the "Building" one.
 
