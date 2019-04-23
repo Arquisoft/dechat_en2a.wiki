@@ -29,7 +29,7 @@ Thomas will create a video just in case the application does not work. Plus, he 
 We have asked Labra whether the load tests with Gatling are mandatory. They are technically not, but he highly encourages us to do a few in order to show the results in the final presentation. Not assigned.
 
 ## User manual
-Almost finished. A link should be added to make it accessible from the application. Each of the members should post a photo and short description of themselves in an issue opened for that purpose, so they can be shown in the manual section regarding the developers.
+Almost finished. A link should be added to make it accessible from the application. Each of the members should post a photo and short description of themselves in an [issue](https://github.com/Arquisoft/dechat_en2a/issues/111) opened for that purpose, so they can be shown in the manual section regarding the developers.
 
 ## License
 Now that the project will be tried out, seen and studied by outsiders, the license will be changed with the GPL, which protects the work of the team while still remaining as free software.
