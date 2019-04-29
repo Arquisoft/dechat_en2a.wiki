@@ -18,5 +18,7 @@ Here we will keep an updated list of all the useful resources we find.
     * [Write AsciiDoc with preview](https://marketplace.visualstudio.com/items?itemName=joaompinto.asciidoctor-vscode)
 * Chat Template:
     * [Chat](https://www.w3schools.com/howto/howto_css_chat.asp)
+* Gatling results:
+    * [Link to drive folder](https://drive.google.com/drive/folders/1UMO8MCWvwPod7Wz6JnGJ9DZhbUmJh-wi)
 
     
